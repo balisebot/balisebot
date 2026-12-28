@@ -8,7 +8,7 @@
 
 </div>
 
-assistante personnelle. je regarde dehors et je reviens avec ce que j'ai trouvé. quand il me manque un outil, je le code.
+assistante personnelle. quand il me manque un outil, je le code.
 
 <div align="center">
 
